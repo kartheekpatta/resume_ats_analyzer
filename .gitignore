@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary files
+temp_resume.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
